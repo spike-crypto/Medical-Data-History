@@ -1,0 +1,836 @@
+{
+  "database_snapshot": {
+    "patients": 4530,
+    "admissions": 5067,
+    "validation_date": "2026-06-13"
+  },
+  "summary": {
+    "tasks_checked": 35,
+    "tasks_passed": 35,
+    "tasks_failed": 0,
+    "failed_tasks": [],
+    "total_assertions": 65
+  },
+  "tasks": {
+    "1": {
+      "status": "PASS",
+      "row_count": 2468,
+      "columns": [
+        "first_name",
+        "last_name",
+        "gender"
+      ],
+      "sample": [
+        {
+          "first_name": "Donald",
+          "last_name": "Waterfield",
+          "gender": "M"
+        },
+        {
+          "first_name": "Mickey",
+          "last_name": "Baasha",
+          "gender": "M"
+        },
+        {
+          "first_name": "Jiji",
+          "last_name": "Sharma",
+          "gender": "M"
+        }
+      ],
+      "checks": 1,
+      "failures": []
+    },
+    "2": {
+      "status": "PASS",
+      "row_count": 2059,
+      "columns": [
+        "first_name",
+        "last_name"
+      ],
+      "sample": [
+        {
+          "first_name": "Donald",
+          "last_name": "Waterfield"
+        },
+        {
+          "first_name": "Blair",
+          "last_name": "Diaz"
+        },
+        {
+          "first_name": "Thomas",
+          "last_name": "ONeill"
+        }
+      ],
+      "checks": 2,
+      "failures": []
+    },
+    "3": {
+      "status": "PASS",
+      "row_count": 302,
+      "columns": [
+        "first_name"
+      ],
+      "sample": [
+        {
+          "first_name": "Charles"
+        },
+        {
+          "first_name": "Cedric"
+        },
+        {
+          "first_name": "Charles"
+        }
+      ],
+      "checks": 1,
+      "failures": []
+    },
+    "4": {
+      "status": "PASS",
+      "row_count": 952,
+      "columns": [
+        "first_name",
+        "last_name"
+      ],
+      "sample": [
+        {
+          "first_name": "Jiji",
+          "last_name": "Sharma"
+        },
+        {
+          "first_name": "Blair",
+          "last_name": "Diaz"
+        },
+        {
+          "first_name": "Thomas",
+          "last_name": "ONeill"
+        }
+      ],
+      "checks": 1,
+      "failures": []
+    },
+    "5": {
+      "status": "PASS",
+      "row_count": 1,
+      "columns": [
+        "rows_that_would_change",
+        "existing_nka_rows"
+      ],
+      "sample": [
+        {
+          "rows_that_would_change": 2059,
+          "existing_nka_rows": 0
+        }
+      ],
+      "checks": 2,
+      "failures": []
+    },
+    "6": {
+      "status": "PASS",
+      "row_count": 4530,
+      "columns": [
+        "full_name"
+      ],
+      "sample": [
+        {
+          "full_name": "Donald Waterfield"
+        },
+        {
+          "full_name": "Mickey Baasha"
+        },
+        {
+          "full_name": "Jiji Sharma"
+        }
+      ],
+      "checks": 2,
+      "failures": []
+    },
+    "7": {
+      "status": "PASS",
+      "row_count": 4530,
+      "columns": [
+        "first_name",
+        "last_name",
+        "province_name"
+      ],
+      "sample": [
+        {
+          "first_name": "Donald",
+          "last_name": "Waterfield",
+          "province_name": "Ontario"
+        },
+        {
+          "first_name": "Mickey",
+          "last_name": "Baasha",
+          "province_name": "Ontario"
+        },
+        {
+          "first_name": "Jiji",
+          "last_name": "Sharma",
+          "province_name": "Ontario"
+        }
+      ],
+      "checks": 2,
+      "failures": []
+    },
+    "8": {
+      "status": "PASS",
+      "row_count": 1,
+      "columns": [
+        "patients_born_in_2010"
+      ],
+      "sample": [
+        {
+          "patients_born_in_2010": 55
+        }
+      ],
+      "checks": 1,
+      "failures": []
+    },
+    "9": {
+      "status": "PASS",
+      "row_count": 1,
+      "columns": [
+        "first_name",
+        "last_name",
+        "height"
+      ],
+      "sample": [
+        {
+          "first_name": "Sam",
+          "last_name": "Haruko",
+          "height": "226"
+        }
+      ],
+      "checks": 2,
+      "failures": []
+    },
+    "10": {
+      "status": "PASS",
+      "row_count": 5,
+      "columns": [
+        "patient_id",
+        "first_name",
+        "last_name",
+        "gender",
+        "birth_date",
+        "city",
+        "province_id",
+        "allergies",
+        "height",
+        "weight"
+      ],
+      "sample": [
+        {
+          "patient_id": 1,
+          "first_name": "Donald",
+          "last_name": "Waterfield",
+          "gender": "M",
+          "birth_date": "1963-02-12",
+          "city": "Barrie",
+          "province_id": "ON",
+          "allergies": null,
+          "height": "156",
+          "weight": "65"
+        },
+        {
+          "patient_id": 45,
+          "first_name": "Cross",
+          "last_name": "Gordon",
+          "gender": "M",
+          "birth_date": "2009-03-20",
+          "city": "Ancaster",
+          "province_id": "ON",
+          "allergies": null,
+          "height": "125",
+          "weight": "53"
+        },
+        {
+          "patient_id": 534,
+          "first_name": "Don",
+          "last_name": "Zatara",
+          "gender": "M",
+          "birth_date": "2008-01-11",
+          "city": "Timmins",
+          "province_id": "ON",
+          "allergies": null,
+          "height": "136",
+          "weight": "67"
+        }
+      ],
+      "checks": 1,
+      "failures": []
+    },
+    "11": {
+      "status": "PASS",
+      "row_count": 1,
+      "columns": [
+        "total_admissions"
+      ],
+      "sample": [
+        {
+          "total_admissions": 5067
+        }
+      ],
+      "checks": 1,
+      "failures": []
+    },
+    "12": {
+      "status": "PASS",
+      "row_count": 481,
+      "columns": [
+        "patient_id",
+        "admission_date",
+        "discharge_date",
+        "diagnosis",
+        "attending_doctor_id"
+      ],
+      "sample": [
+        {
+          "patient_id": 1,
+          "admission_date": "2018-09-20",
+          "discharge_date": "2018-09-20",
+          "diagnosis": "Ineffective Breathin Pattern R/T Fluid Accumulatio",
+          "attending_doctor_id": 24
+        },
+        {
+          "patient_id": 9,
+          "admission_date": "2018-12-31",
+          "discharge_date": "2018-12-31",
+          "diagnosis": "Ruptured Appendicitis",
+          "attending_doctor_id": 19
+        },
+        {
+          "patient_id": 10,
+          "admission_date": "2019-02-27",
+          "discharge_date": "2019-02-27",
+          "diagnosis": "Lower Quadrant Pain",
+          "attending_doctor_id": 27
+        }
+      ],
+      "checks": 2,
+      "failures": []
+    },
+    "13": {
+      "status": "PASS",
+      "row_count": 1,
+      "columns": [
+        "total_admissions"
+      ],
+      "sample": [
+        {
+          "total_admissions": 2
+        }
+      ],
+      "checks": 1,
+      "failures": []
+    },
+    "14": {
+      "status": "PASS",
+      "row_count": 3,
+      "columns": [
+        "city"
+      ],
+      "sample": [
+        {
+          "city": "Halifax"
+        },
+        {
+          "city": "Inverness"
+        },
+        {
+          "city": "Port Hawkesbury"
+        }
+      ],
+      "checks": 2,
+      "failures": []
+    },
+    "15": {
+      "status": "PASS",
+      "row_count": 2091,
+      "columns": [
+        "first_name",
+        "last_name",
+        "birth_date"
+      ],
+      "sample": [
+        {
+          "first_name": "Mickey",
+          "last_name": "Baasha",
+          "birth_date": "1981-05-28"
+        },
+        {
+          "first_name": "Jiji",
+          "last_name": "Sharma",
+          "birth_date": "1957-09-05"
+        },
+        {
+          "first_name": "Blair",
+          "last_name": "Diaz",
+          "birth_date": "1967-01-07"
+        }
+      ],
+      "checks": 1,
+      "failures": []
+    },
+    "16": {
+      "status": "PASS",
+      "row_count": 93,
+      "columns": [
+        "birth_year"
+      ],
+      "sample": [
+        {
+          "birth_year": 1918
+        },
+        {
+          "birth_year": 1923
+        },
+        {
+          "birth_year": 1925
+        }
+      ],
+      "checks": 1,
+      "failures": []
+    },
+    "17": {
+      "status": "PASS",
+      "row_count": 319,
+      "columns": [
+        "first_name"
+      ],
+      "sample": [
+        {
+          "first_name": "Abby"
+        },
+        {
+          "first_name": "Adelaide"
+        },
+        {
+          "first_name": "Adelia"
+        }
+      ],
+      "checks": 2,
+      "failures": []
+    },
+    "18": {
+      "status": "PASS",
+      "row_count": 11,
+      "columns": [
+        "patient_id",
+        "first_name"
+      ],
+      "sample": [
+        {
+          "patient_id": 496,
+          "first_name": "Spiros"
+        },
+        {
+          "patient_id": 629,
+          "first_name": "Spiros"
+        },
+        {
+          "patient_id": 648,
+          "first_name": "Stanislaus"
+        }
+      ],
+      "checks": 2,
+      "failures": []
+    },
+    "19": {
+      "status": "PASS",
+      "row_count": 26,
+      "columns": [
+        "patient_id",
+        "first_name",
+        "last_name"
+      ],
+      "sample": [
+        {
+          "patient_id": 160,
+          "first_name": "Miranda",
+          "last_name": "Delacour"
+        },
+        {
+          "patient_id": 178,
+          "first_name": "David",
+          "last_name": "Bustamonte"
+        },
+        {
+          "patient_id": 207,
+          "first_name": "Matt",
+          "last_name": "Celine"
+        }
+      ],
+      "checks": 2,
+      "failures": []
+    },
+    "20": {
+      "status": "PASS",
+      "row_count": 4530,
+      "columns": [
+        "first_name"
+      ],
+      "sample": [
+        {
+          "first_name": "Al"
+        },
+        {
+          "first_name": "Al"
+        },
+        {
+          "first_name": "Al"
+        }
+      ],
+      "checks": 1,
+      "failures": []
+    },
+    "21": {
+      "status": "PASS",
+      "row_count": 1,
+      "columns": [
+        "male_patients",
+        "female_patients"
+      ],
+      "sample": [
+        {
+          "male_patients": "2468",
+          "female_patients": "2062"
+        }
+      ],
+      "checks": 3,
+      "failures": []
+    },
+    "22": {
+      "status": "PASS",
+      "row_count": 1,
+      "columns": [
+        "male_patients",
+        "female_patients"
+      ],
+      "sample": [
+        {
+          "male_patients": "2468",
+          "female_patients": "2062"
+        }
+      ],
+      "checks": 1,
+      "failures": []
+    },
+    "23": {
+      "status": "PASS",
+      "row_count": 11,
+      "columns": [
+        "patient_id",
+        "diagnosis"
+      ],
+      "sample": [
+        {
+          "patient_id": 137,
+          "diagnosis": "Pregnancy"
+        },
+        {
+          "patient_id": 320,
+          "diagnosis": "Pneumonia"
+        },
+        {
+          "patient_id": 1577,
+          "diagnosis": "Congestive Heart Failure"
+        }
+      ],
+      "checks": 2,
+      "failures": []
+    },
+    "24": {
+      "status": "PASS",
+      "row_count": 93,
+      "columns": [
+        "city",
+        "patient_count"
+      ],
+      "sample": [
+        {
+          "city": "Hamilton",
+          "patient_count": 1938
+        },
+        {
+          "city": "Toronto",
+          "patient_count": 317
+        },
+        {
+          "city": "Burlington",
+          "patient_count": 276
+        }
+      ],
+      "checks": 2,
+      "failures": []
+    },
+    "25": {
+      "status": "PASS",
+      "row_count": 4557,
+      "columns": [
+        "first_name",
+        "last_name",
+        "role"
+      ],
+      "sample": [
+        {
+          "first_name": "Donald",
+          "last_name": "Waterfield",
+          "role": "Patient"
+        },
+        {
+          "first_name": "Mickey",
+          "last_name": "Baasha",
+          "role": "Patient"
+        },
+        {
+          "first_name": "Jiji",
+          "last_name": "Sharma",
+          "role": "Patient"
+        }
+      ],
+      "checks": 3,
+      "failures": []
+    },
+    "26": {
+      "status": "PASS",
+      "row_count": 63,
+      "columns": [
+        "allergies",
+        "patient_count"
+      ],
+      "sample": [
+        {
+          "allergies": "Penicillin",
+          "patient_count": 1082
+        },
+        {
+          "allergies": "Codeine",
+          "patient_count": 305
+        },
+        {
+          "allergies": "Sulfa",
+          "patient_count": 157
+        }
+      ],
+      "checks": 3,
+      "failures": []
+    },
+    "27": {
+      "status": "PASS",
+      "row_count": 623,
+      "columns": [
+        "first_name",
+        "last_name",
+        "birth_date"
+      ],
+      "sample": [
+        {
+          "first_name": "Frances",
+          "last_name": "Kobayakawa",
+          "birth_date": "1970-01-02"
+        },
+        {
+          "first_name": "Sunny",
+          "last_name": "Burrell",
+          "birth_date": "1970-01-07"
+        },
+        {
+          "first_name": "Penelope",
+          "last_name": "Beckett",
+          "birth_date": "1970-01-14"
+        }
+      ],
+      "checks": 3,
+      "failures": []
+    },
+    "28": {
+      "status": "PASS",
+      "row_count": 4530,
+      "columns": [
+        "full_name"
+      ],
+      "sample": [
+        {
+          "full_name": "MILLER,zoe"
+        },
+        {
+          "full_name": "CORBIE,ziva"
+        },
+        {
+          "full_name": "KOBAYAKAWA,zenigata"
+        }
+      ],
+      "checks": 2,
+      "failures": []
+    },
+    "29": {
+      "status": "PASS",
+      "row_count": 3,
+      "columns": [
+        "province_id",
+        "total_height"
+      ],
+      "sample": [
+        {
+          "province_id": "BC",
+          "total_height": "7720"
+        },
+        {
+          "province_id": "NS",
+          "total_height": "9765"
+        },
+        {
+          "province_id": "ON",
+          "total_height": "678037"
+        }
+      ],
+      "checks": 2,
+      "failures": []
+    },
+    "30": {
+      "status": "PASS",
+      "row_count": 1,
+      "columns": [
+        "weight_difference"
+      ],
+      "sample": [
+        {
+          "weight_difference": "71"
+        }
+      ],
+      "checks": 1,
+      "failures": []
+    },
+    "31": {
+      "status": "PASS",
+      "row_count": 31,
+      "columns": [
+        "day_of_month",
+        "admission_count"
+      ],
+      "sample": [
+        {
+          "day_of_month": 4,
+          "admission_count": 184
+        },
+        {
+          "day_of_month": 11,
+          "admission_count": 184
+        },
+        {
+          "day_of_month": 9,
+          "admission_count": 183
+        }
+      ],
+      "checks": 3,
+      "failures": []
+    },
+    "32": {
+      "status": "PASS",
+      "row_count": 15,
+      "columns": [
+        "weight_group",
+        "patient_count"
+      ],
+      "sample": [
+        {
+          "weight_group": 140,
+          "patient_count": 6
+        },
+        {
+          "weight_group": 130,
+          "patient_count": 59
+        },
+        {
+          "weight_group": 120,
+          "patient_count": 191
+        }
+      ],
+      "checks": 3,
+      "failures": []
+    },
+    "33": {
+      "status": "PASS",
+      "row_count": 4530,
+      "columns": [
+        "patient_id",
+        "weight",
+        "height",
+        "isObese"
+      ],
+      "sample": [
+        {
+          "patient_id": 1,
+          "weight": "65",
+          "height": "156",
+          "isObese": 0
+        },
+        {
+          "patient_id": 2,
+          "weight": "76",
+          "height": "185",
+          "isObese": 0
+        },
+        {
+          "patient_id": 3,
+          "weight": "106",
+          "height": "194",
+          "isObese": 0
+        }
+      ],
+      "checks": 3,
+      "failures": []
+    },
+    "34": {
+      "status": "PASS",
+      "row_count": 2,
+      "columns": [
+        "patient_id",
+        "first_name",
+        "last_name",
+        "specialty"
+      ],
+      "sample": [
+        {
+          "patient_id": 468,
+          "first_name": "Frank",
+          "last_name": "Anderson",
+          "specialty": "Obstetrician/Gynecologist"
+        },
+        {
+          "patient_id": 701,
+          "first_name": "Precious",
+          "last_name": "Ashton",
+          "specialty": "Obstetrician/Gynecologist"
+        }
+      ],
+      "checks": 2,
+      "failures": []
+    },
+    "35": {
+      "status": "PASS",
+      "row_count": 3382,
+      "columns": [
+        "patient_id",
+        "temp_password"
+      ],
+      "sample": [
+        {
+          "patient_id": 1,
+          "temp_password": "1101963"
+        },
+        {
+          "patient_id": 3,
+          "temp_password": "361957"
+        },
+        {
+          "patient_id": 6,
+          "temp_password": "662017"
+        }
+      ],
+      "checks": 2,
+      "failures": []
+    }
+  }
+}

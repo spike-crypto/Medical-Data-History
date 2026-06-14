@@ -1,0 +1,5 @@
+.env
+.git
+*.docx
+*.pdf
+qa-render/
